@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+		<title>Package Tracker</title>
+		<script src="https://cdn.tailwindcss.com"></script>
+    </head>
+    <body class="bg-blue-800 p-6 text-white text-center">
+        <h1 class="text-4xl font-bold text-orange-400">Sam's Package Tracker</h1>
+        <p class="text-xl mt-3 font-bold">A package tracker using a Ship24 API!</p>
+        <div>
+            <div class="mt-8">
+                <label for="api-key" class="underline">API key:</label>
+                <input type="password" id="api-key" class="text-black text-center" placeholder="Paste your Ship24 API key">
+            </div>
+
+            <div class="mt-2">
+                <label for="tracking-number" class="underline">Tracking number:</label>
+                <input type="text" id="tracking-number" class="text-black text-center" placeholder="Enter your tracking number">
+            </div>
+            
+            <button id="track-btn" class="mt-10 font-bold text-2xl text-green-700 px-6 py-2 rounded-full border-4 border-green-700 bg-green-400">Track</button>
+                <p id="error" class="font-bold text-red-500"></p>
+        </div>
+    
+            <div id="results" class="hidden mt-8">    
+                <h2 class="text-3xl font-bold text-orange-400">Results:</h2>
+        
+                <div>
+                    <p><span class="underline">Status:</span> <span id="status">In transit</span></p>
+                    <p><span class="underline">Carrier:</span> <span id="carrier">DHL</span></p>
+                    <p id="route-row" class="hidden"><span class="underline">Route:</span> <span id="route"></span></p>
+                </div>
+        
+                <div id="timeline">
+                    <div>
+                        <p>Departed on international flight</p>
+                        <p>12 Dec 2026 - Hong Kong, HK</p>
+                    </div>
+        
+                    <div>
+                        <p>Processed at export sorting hub</p>
+                        <p>11 Dec 2026 - Hong Kong, HK</p>
+                    </div>
+        
+                    <div>
+                        <p>Departed from facility</p>
+                        <p>10 Dec 2026 - Shenzhen, CN</p>
+                    </div>
+            </div>
+        
+        </div>
+
+        <script type="module" src="app.js"></script>
+    </body>
+</html>
+        
